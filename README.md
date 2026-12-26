@@ -46,7 +46,7 @@ deploy and maintain secure, reliable and scalable cloud environments.
 
 ## Featured Projects
 
-### Linux User Management and Access Control
+### [Linux User Management and Access Control](01-linux-administration/01-user-management-and-permissions/README.md)
 
 Configured a multi-user Linux environment using file permissions,
 user accounts, group ownership and the principle of least privilege.
@@ -92,3 +92,4 @@ Each documented project will include:
 ## Connect With Me
 
 [GitHub Profile](https://github.com/Mankelvo)
+
